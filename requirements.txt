@@ -1,0 +1,10 @@
+PySide6-Essentials
+numpy
+opencv-python-headless
+scipy
+scikit-image
+matplotlib
+reportlab
+pymupdf
+python-pptx
+pytest

@@ -1,0 +1,168 @@
+{
+ "heal": {
+  "invisible": {
+   "Portrait": 44.02,
+   "Coffee": 44.38,
+   "Cat": 44.43,
+   "Marksheet": 42.19
+  },
+  "time": {
+   "Portrait": [
+    0.12,
+    0.1
+   ],
+   "Coffee": [
+    0.11,
+    0.1
+   ],
+   "Cat": [
+    0.09,
+    0.08
+   ],
+   "Marksheet": [
+    0.27,
+    0.18
+   ]
+  },
+  "detection": {
+   "edits": 100,
+   "touched_blocks": 7420,
+   "found": 7420,
+   "untouched_blocks": 592880,
+   "false_alarms": 0
+  },
+  "levels": [
+   5,
+   10,
+   20,
+   30,
+   40,
+   50,
+   60,
+   70,
+   80
+  ],
+  "one area": {
+   "recovered": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    80.4,
+    59.9,
+    40.9
+   ],
+   "psnr": [
+    46.5,
+    41.4,
+    38.2,
+    36.2,
+    34.7,
+    33.2,
+    26.5,
+    22.9,
+    20.5
+   ]
+  },
+  "scattered": {
+   "recovered": [
+    99.3,
+    99.0,
+    96.2,
+    90.6,
+    83.4,
+    75.1,
+    64.1,
+    51.2,
+    35.9
+   ],
+   "psnr": [
+    42.0,
+    39.2,
+    35.4,
+    32.4,
+    30.4,
+    28.2,
+    25.9,
+    23.9,
+    21.7
+   ]
+  }
+ },
+ "autofix": {
+  "photos": [
+   "motorcycle_left",
+   "rocket",
+   "coins",
+   "cell",
+   "ihc",
+   "brick",
+   "moon",
+   "retina"
+  ],
+  "runs": 144,
+  "detected": 140,
+  "named_correctly": 126,
+  "confusion": {
+   "Gaussian": {
+    "Gaussian": 24
+   },
+   "Salt & pepper": {
+    "Salt & pepper": 24
+   },
+   "Uniform": {
+    "Uniform": 22,
+    "Gaussian": 2
+   },
+   "Rayleigh": {
+    "Rayleigh": 22,
+    "none": 1,
+    "Gaussian": 1
+   },
+   "Gamma (Erlang)": {
+    "Gamma (Erlang)": 21,
+    "none": 1,
+    "Rayleigh": 2
+   },
+   "Exponential": {
+    "Gamma (Erlang)": 9,
+    "Exponential": 13,
+    "none": 2
+   }
+  },
+  "clean_called_noisy": [],
+  "psnr_before": 20.06,
+  "psnr_after": 32.05,
+  "psnr_best_fixed_filter": 26.98,
+  "beats_best_fixed_filter": 110,
+  "worse_than_input": 0
+ },
+ "average": {
+  "K": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32
+  ],
+  "measured": [
+   19.33,
+   13.69,
+   9.72,
+   6.94,
+   5.01,
+   3.67
+  ],
+  "theory": [
+   19.33,
+   13.67,
+   9.66,
+   6.83,
+   4.83,
+   3.42
+  ]
+ }
+}
